@@ -4,6 +4,10 @@
 
 One flattering camera hides failures that become obvious under neutral clay.
 
+**Authoring:** GPT-6.3 Astra via Codex
+
+**Pipeline:** Blender and C++ clay review; no learned renderer
+
 ![Key, reverse key and low oblique diagnostic](../../../assets/light.jpg)
 
 **Method.** Use the same orthographic scale for −90°, −42°, 0°, 42° and 90°. Render both uniform clay and darker eye pieces. Reverse the key and capture close crops of lids, lips and nasal underside.

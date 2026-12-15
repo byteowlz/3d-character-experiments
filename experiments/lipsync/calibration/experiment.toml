@@ -1,0 +1,6 @@
+title = "Governor: a closed mouth wins the wrong benchmark"
+status = "LIMITED"
+access = "notes only"
+takeaway = "A constant closed mouth beat a moving rig on average error because many reference frames were closed."
+authoring = "GPT-6.2 Astra"
+pipeline = "LAM rig, measured aperture and fitted channel gains"

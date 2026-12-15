@@ -4,6 +4,10 @@
 
 Give bilabial closures priority over the vowel envelope and any loudness-driven jaw floor.
 
+**Authoring:** Claude Opus 5.5 (driver); DeepSeek V4.1 Flash (LAM recipes)
+
+**Pipeline:** Wav2Vec2 XLSR-53 espeak CV-FT, CTC alignment and viseme curves
+
 ![Illustration of why a jaw value is not lip contact: the shader with and without lip closure](../../../assets/lips.jpg)
 
 *Separate shader diagnostic, not footage of the measured line.*

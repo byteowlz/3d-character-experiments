@@ -1,7 +1,7 @@
 import { hash01, type HairCardAsset } from "./cards";
 
 /** Points along a fibre. */
-const FIBRE_POINTS = 14;
+export const FIBRE_POINTS = 14;
 /** Width of a hair, metres. */
 const HAIR_WIDTH_M = 0.00011;
 

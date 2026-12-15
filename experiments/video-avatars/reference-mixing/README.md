@@ -4,6 +4,14 @@
 
 Warp and mix a character’s own reference mouths rather than reconstructing every tooth from scratch.
 
+**Authoring:** Claude Opus 5.5
+
+**Pipeline:** MiniMax H3 teacher, custom audio encoder and reference mixer, ONNX
+
+![Sienna control bank showing eight distinct mouth states](../../../assets/studies/bank.jpg)
+
+*Sienna control bank showing eight distinct mouth states. These are rendered examples, not neural outputs or training images.*
+
 **Method.** Prepare aligned 256-pixel lower-face crops and double-resolution oral patches. At 100 Hz, encode 16 kHz audio into 128 features. Predict flows and mixing weights over selected references. Export audio and image networks to ONNX.
 
 **Result.** Identity-specific models ran offline on CPUs and in browser WASM. The original two corpora differed in size and language. One had 64 German training clips and no English ones; English playback did not demonstrate bilingual training.

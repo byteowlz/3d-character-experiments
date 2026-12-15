@@ -1,0 +1,6 @@
+title = "Henrik: measure the lips after rendering"
+status = "PROMISING"
+access = "notes only"
+takeaway = "Five-view projection lost accuracy as the face turned. Detecting each rendered mouth was more reliable."
+authoring = "GPT-6.2 Astra"
+pipeline = "LAM bake, MediaPipe landmarks and lip-border alignment"

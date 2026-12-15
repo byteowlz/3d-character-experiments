@@ -4,6 +4,14 @@
 
 Dense depth fit the generated orbit but made the fit to real observations worse.
 
+**Authoring:** GPT-6.3 Astra
+
+**Pipeline:** MiniMax H3 orbit, COLMAP and held-out landmark fitting
+
+![In both groups, four real views beat the dense orbit](../../../assets/studies/synthetic-orbit.svg)
+
+*In both groups, four real views beat the dense orbit. Lower is better. No identity imagery is included.*
+
 **Method.** Register 96 views sampled from a generated H3 orbit using COLMAP. Compare corrections to one common head against two groups of withheld frames from the same recording. Fit camera pose per test frame; average regional median landmark errors normalized by outer eye spacing.
 
 **Result.** All 96 cameras registered. A 359.9° total hid a 30° local jump. Real-only corrections beat the baseline on all 11 held-out frames. These are correlated observations of one identity, not a recognition test.

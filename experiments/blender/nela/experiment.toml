@@ -1,0 +1,6 @@
+title = "Nela: sculpting a neutral head in Blender"
+status = "PROMISING"
+access = "notes only"
+takeaway = "A neutral face has to read from the side before hair or a texture can help."
+authoring = "GPT-6.3 Astra via Codex"
+pipeline = "Blender Human Base Meshes 1.4.1; editable Blender sculpt"

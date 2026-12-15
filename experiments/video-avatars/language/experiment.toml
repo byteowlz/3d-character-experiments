@@ -1,0 +1,6 @@
+title = "Governor: English playback is not English training"
+status = "LIMITED"
+access = "notes only"
+takeaway = "A bilingual demo concealed a German-only teacher set."
+authoring = "GPT-6.3 Astra"
+pipeline = "Governor: German-trained audio encoder and mouth mixer"

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404">
+<rect width="960" height="404" fill="#13202b"/>
+<g fill="#f3f5f7" font-size="21" font-family="sans-serif"><text x="32" y="40" font-weight="bold" font-size="25">Sync confidence   /   Reference, speech cues and oracle</text>
+<text x="32" y="92">Governor · source</text><rect x="270" y="73" width="520" height="19" fill="#243b4b"/><rect x="270" y="73" width="520.00" height="19" fill="#aed1ed"/><text x="923" y="92" text-anchor="end" fill="#aed1ed">7.60</text>
+<text x="32" y="141">Governor · cues</text><rect x="270" y="122" width="520" height="19" fill="#243b4b"/><rect x="270" y="122" width="195.00" height="19" fill="#f2ac75"/><text x="923" y="141" text-anchor="end" fill="#f2ac75">2.85</text>
+<text x="32" y="190">Governor · oracle</text><rect x="270" y="171" width="520" height="19" fill="#243b4b"/><rect x="270" y="171" width="249.05" height="19" fill="#69d9ce"/><text x="923" y="190" text-anchor="end" fill="#69d9ce">3.64</text>
+<text x="32" y="239">Marshal · source</text><rect x="270" y="220" width="520" height="19" fill="#243b4b"/><rect x="270" y="220" width="514.53" height="19" fill="#aed1ed"/><text x="923" y="239" text-anchor="end" fill="#aed1ed">7.52</text>
+<text x="32" y="288">Marshal · cues</text><rect x="270" y="269" width="520" height="19" fill="#243b4b"/><rect x="270" y="269" width="208.68" height="19" fill="#f2ac75"/><text x="923" y="288" text-anchor="end" fill="#f2ac75">3.05</text>
+<text x="32" y="337">Marshal · oracle</text><rect x="270" y="318" width="520" height="19" fill="#243b4b"/><rect x="270" y="318" width="263.42" height="19" fill="#69d9ce"/><text x="923" y="337" text-anchor="end" fill="#69d9ce">3.85</text>
+</g></svg>

@@ -4,6 +4,14 @@
 
 Evaluate edits against a fixed base, then save them as independently adjustable shape keys.
 
+**Authoring:** GPT-6.3 Astra via Codex
+
+**Pipeline:** Blender shape keys and NumPy; Nela as the historical example
+
+![Nela’s Blender projection check: baseline, local edit, restoration](../../../assets/studies/depth.jpg)
+
+*Nela’s Blender projection check: baseline, local edit, restoration. This historical sculpt is separate from the small brush example below.*
+
 **Method.** Use ellipsoid falloffs, paired strokes and tapered contours in local coordinates. Intersect mesh edges with sagittal slices near the lids. Save, reopen and check a known change against the base.
 
 **Result.** The neutral study could be reopened and edited. A deliberately displaced eye failed the contact test. This verifies the process, not visual acceptance of a specific face.

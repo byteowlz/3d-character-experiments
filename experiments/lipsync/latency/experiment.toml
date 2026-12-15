@@ -1,0 +1,6 @@
+title = "Henrik: immediate speech or aligned lips?"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Starting the voice immediately left the mouth waiting for alignment."
+authoring = "GPT-6.2 Astra"
+pipeline = "Henrik: LAM playback and Wav2Vec2 phoneme alignment"

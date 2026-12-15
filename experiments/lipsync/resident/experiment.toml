@@ -1,0 +1,6 @@
+title = "Keep a small mouth bank ready before playback"
+status = "WORKING"
+access = "notes only"
+takeaway = "Missing one texture deadline can flash the resting mouth in the middle of a word."
+authoring = "GPT-6.2 Astra"
+pipeline = "LAM view bank and WebGL texture playback"

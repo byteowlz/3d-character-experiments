@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208">
+<rect width="960" height="208" fill="#13202b"/>
+<g fill="#f3f5f7" font-size="21" font-family="sans-serif"><text x="32" y="40" font-weight="bold" font-size="25">Half-scale resident tier   /   Plays by skipped audio indices</text>
+<text x="32" y="92">No skip</text><rect x="270" y="73" width="520" height="19" fill="#243b4b"/><rect x="270" y="73" width="520.00" height="19" fill="#f2ac75"/><text x="923" y="92" text-anchor="end" fill="#f2ac75">476</text>
+<text x="32" y="141">One or more skips</text><rect x="270" y="122" width="520" height="19" fill="#243b4b"/><rect x="270" y="122" width="4.37" height="19" fill="#69d9ce"/><text x="923" y="141" text-anchor="end" fill="#69d9ce">4</text>
+</g></svg>

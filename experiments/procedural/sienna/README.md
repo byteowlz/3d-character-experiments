@@ -4,7 +4,15 @@
 
 A full-screen triangle can produce an expressive stylized portrait. There is no mesh to export.
 
+**Authoring:** GPT-6.3 Astra
+
+**Pipeline:** WebGL2 / GLSL procedural portrait; no learned inference
+
 ![Clay and shaded variants](../../../assets/sienna.jpg)
+
+![Neutral, open and pressed states of Sienna](../../../assets/studies/morph.jpg)
+
+For matched, independent jaw and head-motion examples, use the [two-clock control](../../video-avatars/performance/).
 
 **Method.** Concatenate the anatomy, paint, hair and stage layers after common.glsl. Trace the head field, shade analytic eyes and oral surfaces, and layer curved locks. Set expression weights directly.
 

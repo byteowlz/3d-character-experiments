@@ -1,0 +1,6 @@
+title = "Where scalp displacement stops working"
+status = "LIMITED"
+access = "notes only"
+takeaway = "A scalp can expand around short hair but cannot turn into a shoulder-length groom."
+authoring = "Claude Opus 5.5"
+pipeline = "Qwen Image 2.1 synthetic inputs and GNM Head v3"

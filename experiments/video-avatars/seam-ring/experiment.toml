@@ -1,0 +1,6 @@
+title = "Inpaint only the seam around a borrowed mouth"
+status = "DEAD END"
+access = "notes only"
+takeaway = "A clean join on one frame can still flicker through a sentence."
+authoring = "Gemini 4 Neon (High) via agy"
+pipeline = "MiniMax H3 donors, Qwen-Image-Edit 2511 and Differential Diffusion"

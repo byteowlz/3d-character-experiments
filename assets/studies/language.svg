@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306">
+<rect width="960" height="306" fill="#13202b"/>
+<g fill="#f3f5f7" font-size="21" font-family="sans-serif"><text x="32" y="40" font-weight="bold" font-size="25">Governor   /   Available teacher clips, by language</text>
+<text x="32" y="92">German · train</text><rect x="270" y="73" width="520" height="19" fill="#243b4b"/><rect x="270" y="73" width="520.00" height="19" fill="#69d9ce"/><text x="923" y="92" text-anchor="end" fill="#69d9ce">64</text>
+<text x="32" y="141">German · test</text><rect x="270" y="122" width="520" height="19" fill="#243b4b"/><rect x="270" y="122" width="81.25" height="19" fill="#aed1ed"/><text x="923" y="141" text-anchor="end" fill="#aed1ed">10</text>
+<text x="32" y="190">English · train</text><rect x="270" y="171" width="520" height="19" fill="#243b4b"/><rect x="270" y="171" width="0.00" height="19" fill="#69d9ce"/><text x="923" y="190" text-anchor="end" fill="#69d9ce">0</text>
+<text x="32" y="239">English · test</text><rect x="270" y="220" width="520" height="19" fill="#243b4b"/><rect x="270" y="220" width="0.00" height="19" fill="#aed1ed"/><text x="923" y="239" text-anchor="end" fill="#aed1ed">0</text>
+</g></svg>

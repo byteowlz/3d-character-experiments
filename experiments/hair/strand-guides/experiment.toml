@@ -1,0 +1,6 @@
+title = "Long hair before cards: guide and child strands"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Storing only the parent curves saved space on disk, not the cost of drawing all their children."
+authoring = "Claude Fable 5.2"
+pipeline = "Gravity-grown guides with seeded child ribbons"

@@ -4,6 +4,18 @@
 
 Fit identity once from the front. Use other views for pose, texture coverage and the hair silhouette.
 
+**Authoring:** Claude Opus 5.5
+
+**Pipeline:** MediaPipe Face Landmarker and Google GNM Head v3
+
+![GNM fits from three very different inputs: Henrik, Mara and the procedural Sienna stress test](../../../assets/studies/gnm.jpg)
+
+*GNM fits from three very different inputs: Henrik, Mara and the procedural Sienna stress test.*
+
+![Keeper in the historical GNM preview, moving through the fitted poses](../../../assets/studies/keeper.gif)
+
+Keeper’s silent preview uses the [edited views](../../../assets/studies/keeper-views.jpg), not the shader inputs below. Compare [Henrik’s four builds](../henrik/), [Mara’s scalp](../hair-hull/) and [the strand pass](../../hair/mesh2hair/).
+
 **Method.** Map 478 MediaPipe landmarks to 68 correspondences. Fit 120 identity coefficients, then a lower-face expression from an open mouth. Reject extra views above 1.2% image-height inner landmark error. Match colour, blend frequency bands, fill holes and pad UV islands.
 
 **Result.** We recovered an animatable head with five mouth controls. Sampling oral colours instead of projecting the whole photo prevented a second set of teeth on the tongue. The 14° jaw hinge is an authored approximation.

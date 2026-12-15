@@ -1,0 +1,6 @@
+title = "Astra: overlapping locks with free tips"
+status = "WORKING"
+access = "runnable"
+takeaway = "Hair that follows the skull all the way to the nape curls inward like a helmet."
+authoring = "GPT-6.2 Astra via Codex"
+pipeline = "Procedural Blender locks; independent Three.js control"

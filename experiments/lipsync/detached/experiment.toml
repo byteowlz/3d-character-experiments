@@ -1,0 +1,6 @@
+title = "Keeper: does the same control work on a floating head?"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Removing the neck and shoulders changed how strongly the video model followed the face dots."
+authoring = "Claude Opus 5.5"
+pipeline = "Qwen-Image-Edit and MiniMax H3 dot control"

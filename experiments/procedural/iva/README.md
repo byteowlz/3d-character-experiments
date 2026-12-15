@@ -4,6 +4,16 @@
 
 The editable surface worked. As a route to a lifelike adult portrait, this version looked like a mannequin.
 
+**Authoring:** GPT-6.3 Astra via Codex
+
+**Pipeline:** C++20 CPU sculpt and rasterizer; no pretrained geometry
+
+![Procedural eye seated and deliberately displaced](../../../assets/studies/controls.jpg)
+
+The displaced eye is a negative control. Uniform clay removes the darker eye material.
+
+![Iva in uniform clay from three angles](../../../assets/studies/clay.jpg)
+
 ![Five views of the procedural head](../../../assets/iva.jpg)
 
 **Method.** Interpolate skull cross-sections, layer local strokes in millimetres and construct eye and mouth regions. Render on the CPU. Review five angles, uniform clay, reversed lighting and a continuous turn.

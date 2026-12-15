@@ -1,0 +1,6 @@
+title = "Marshal: the beard stopped melting, the headset moved"
+status = "DEAD END"
+access = "notes only"
+takeaway = "An improved mouth crop can hide a worse full frame."
+authoring = "Gemini 4 Neon (High) via agy (D1–D3, evaluation); Claude Opus 5.5 via agy (D4 implementation)"
+pipeline = "LivePortrait pose preparation, custom flow and inpainting networks"

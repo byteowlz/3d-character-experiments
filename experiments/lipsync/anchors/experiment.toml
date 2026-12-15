@@ -1,0 +1,6 @@
+title = "Keeper: 28 transitions instead of a movie per line"
+status = "PROMISING"
+access = "notes only"
+takeaway = "Eight mouth anchors need only 28 unordered transitions if each clip can run backward."
+authoring = "Claude Opus 5.5"
+pipeline = "MiniMax H3 first/last-frame transitions; reversible lookup"

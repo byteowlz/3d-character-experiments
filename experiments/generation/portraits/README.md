@@ -4,6 +4,14 @@
 
 Make the input useful for fitting: flat light, a relaxed mouth and an unobstructed jaw.
 
+**Authoring:** Claude Opus 5.5
+
+**Pipeline:** MOSS-Image SFT, Qwen-Image-Edit 2511 and multiple-angles LoRA
+
+![Keeper: the neutral MOSS portrait and the open-mouth edit used to estimate oral colours](../../../assets/studies/keeper-pair.jpg)
+
+*Keeper: the neutral MOSS portrait and the open-mouth edit used to estimate oral colours.*
+
 **Method.** Start with MOSS-Image SFT or your own portrait. Use Qwen-Image-Edit 2511 for a second, open-mouth image. Add angle conditioning for both obliques, profiles and low views. Keep clothing, expression and illumination fixed.
 
 **Result.** The views supplied missing skin colour and an oral palette. They also invented details. In one setup both left and right prompts turned the same way. Mirroring the input and reversing the edit helped coverage, not measurement.

@@ -1,0 +1,6 @@
+title = "Henrik: four passes from portrait to GNM"
+status = "PROMISING"
+access = "notes only"
+takeaway = "A good frontal projection hid a sliding beard edge and glasses that bent with the cheeks."
+authoring = "Claude Opus 5.5"
+pipeline = "Qwen Image 2.1 synthetic inputs and GNM Head v3"

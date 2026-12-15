@@ -1,0 +1,6 @@
+title = "Six moving visemes instead of a render per line"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Baking six continuous mouth performances made playback cheap but lost much of the direct render’s articulation."
+authoring = "Gemini 4 Neon (High) via agy"
+pipeline = "LatentSync 1.6, Whisper tiny and optical flow"

@@ -8,6 +8,7 @@ index:
 # Local controls only: no portrait, detector task, trained weights or GPU
 check:
     bun scripts/index.ts --check
+    uv run --no-project --python 3.12 --with pillow python scripts/check_media.py
     bun test experiments
     uv run --python 3.12 experiments/reconstruction/synthetic-orbit/control.py
     uv run --no-project --python 3.12 --with numpy python experiments/blender/layers/test_layers.py

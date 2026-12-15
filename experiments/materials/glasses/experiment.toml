@@ -1,0 +1,6 @@
+title = "Why glasses cast a black halo"
+status = "WORKING"
+access = "notes only"
+takeaway = "A thin frame looked like a wall to screen-space ambient occlusion."
+authoring = "Claude Fable 5.2"
+pipeline = "Screen-space ambient occlusion; no learned model"

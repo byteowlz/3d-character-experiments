@@ -1,0 +1,6 @@
+title = "Why filling the same speech gap helped only Marshal"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Missing phoneme labels are not necessarily silence, but extending the prior vowel can overshoot."
+authoring = "GPT-6.2 Astra"
+pipeline = "Wav2Vec2 alignment, waveform gate and SyncNet"

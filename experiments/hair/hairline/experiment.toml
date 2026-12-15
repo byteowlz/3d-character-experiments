@@ -1,0 +1,6 @@
+title = "Seat the rim without shrinking the groom"
+status = "WORKING"
+access = "notes only"
+takeaway = "The visible gap was at the forehead. Scaling the whole cap changed the wrong part."
+authoring = "Claude Fable 5.2"
+pipeline = "Scalp-distance correction on imported caps"

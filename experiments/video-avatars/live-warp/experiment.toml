@@ -1,0 +1,6 @@
+title = "A sharp beard on a moving 2D rig"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Keeping original pixels preserved texture, but the deformation spread into the neck."
+authoring = "Gemini 4 Neon (High) via agy"
+pipeline = "PCA motion basis and a shared temporal convolutional network"

@@ -1,0 +1,6 @@
+title = "One video clock for forty moving mouth cells"
+status = "DEAD END"
+access = "notes only"
+takeaway = "Packing the head and mouth atlas together fixed a timing problem, not the wobble in the artwork."
+authoring = "Gemini 4 Neon (High) via agy"
+pipeline = "LivePortrait offline; packed video and WebGL at playback"

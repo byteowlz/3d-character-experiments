@@ -1,0 +1,6 @@
+title = "Fitting a shader portrait to a real mesh"
+status = "WORKING"
+access = "bring inputs"
+takeaway = "Use a known synthetic input to expose the fitter’s assumptions before trying photographs."
+authoring = "GPT-6.3 Astra"
+pipeline = "Sienna shader → MediaPipe → GNM Head v3"
