@@ -1,0 +1,4 @@
+title = "A learned portrait over a 3D driver"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Stabilize expression fitting before blaming the image generator for flicker."

@@ -1,0 +1,4 @@
+title = "Audio to a reference-mixed mouth"
+status = "PROMISING"
+access = "bring inputs"
+takeaway = "Warp and mix a character’s own reference mouths rather than reconstructing every tooth from scratch."

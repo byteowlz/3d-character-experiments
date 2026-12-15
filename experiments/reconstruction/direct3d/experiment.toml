@@ -1,0 +1,4 @@
+title = "Direct3D-V3: detail versus anatomy"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Refining a fitted mesh preserved the proportions we wanted to change."

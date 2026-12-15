@@ -1,0 +1,4 @@
+title = "Should generated side views change the face?"
+status = "DEAD END"
+access = "notes only"
+takeaway = "Equal weighting of generated side views hurt shape fitting in this benchmark."

@@ -1,0 +1,4 @@
+title = "A shared light field for face and room"
+status = "PROMISING"
+access = "notes only"
+takeaway = "Lighting a face and its environment independently made the portrait look pasted in."

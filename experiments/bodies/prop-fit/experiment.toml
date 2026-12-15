@@ -1,0 +1,4 @@
+title = "Fit a band without flattening its folds"
+status = "WORKING"
+access = "runnable"
+takeaway = "Measure the prop’s inner surface, not the distance of each vertex to skin."

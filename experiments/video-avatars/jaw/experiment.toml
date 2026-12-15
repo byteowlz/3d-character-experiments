@@ -1,0 +1,4 @@
+title = "Whole-face wobble versus a constrained jaw"
+status = "WORKING"
+access = "notes only"
+takeaway = "The audio model should not move the forehead when a speaker opens their mouth."

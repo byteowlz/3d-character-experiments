@@ -1,0 +1,9 @@
+{
+  "name": "3d-character-experiments",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "playwright-core": "1.65.1",
+    "three": "0.186.0"
+  }
+}

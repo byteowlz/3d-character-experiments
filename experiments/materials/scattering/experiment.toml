@@ -1,0 +1,4 @@
+title = "Skin blur without softening the eyelashes"
+status = "LIMITED"
+access = "notes only"
+takeaway = "A screen-space pass softened hard shadow edges but needed a material mask."

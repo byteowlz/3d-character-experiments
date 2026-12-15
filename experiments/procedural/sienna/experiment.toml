@@ -1,0 +1,4 @@
+title = "Sienna: a portrait in one fragment shader"
+status = "LIMITED"
+access = "runnable"
+takeaway = "A full-screen triangle can produce an expressive stylized portrait. There is no mesh to export."

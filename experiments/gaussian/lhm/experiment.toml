@@ -1,0 +1,4 @@
+title = "LHM++ from one full-body image"
+status = "LIMITED"
+access = "notes only"
+takeaway = "The available neural renderer could animate the figure, but did not provide the plain browser splat export we needed."

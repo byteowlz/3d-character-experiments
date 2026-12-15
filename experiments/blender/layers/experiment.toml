@@ -1,0 +1,4 @@
+title = "Reversible sculpt layers and eye checks"
+status = "WORKING"
+access = "runnable"
+takeaway = "Evaluate edits against a fixed base, then save them as independently adjustable shape keys."

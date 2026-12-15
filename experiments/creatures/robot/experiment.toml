@@ -1,0 +1,4 @@
+title = "Rigid articulation instead of blendshapes"
+status = "WORKING"
+access = "notes only"
+takeaway = "For a mechanical character the joint tree is a more useful starting point than a deformable human mesh."

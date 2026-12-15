@@ -1,0 +1,4 @@
+title = "Generated meshes to humanoid and creature rigs"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Route by topology before asking an auto-rigger for a skeleton."

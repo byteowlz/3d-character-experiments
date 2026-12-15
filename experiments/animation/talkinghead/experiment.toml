@@ -1,0 +1,4 @@
+title = "TalkingHead, VRM and GLB handoff"
+status = "LIMITED"
+access = "notes only"
+takeaway = "Inspect what the file can animate rather than assuming a GLB is a talking character."

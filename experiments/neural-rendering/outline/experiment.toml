@@ -1,0 +1,4 @@
+title = "Lip outline to mouth texture"
+status = "PROMISING"
+access = "notes only"
+takeaway = "Self-reconstruction avoids supervising the network with a second renderer that has moved the mouth."

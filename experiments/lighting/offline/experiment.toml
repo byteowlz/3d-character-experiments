@@ -1,0 +1,4 @@
+title = "Offline cavity bake versus a live portrait"
+status = "PROMISING"
+access = "notes only"
+takeaway = "Use a path-traced reference to locate missing contact shadows, not as evidence of browser quality."

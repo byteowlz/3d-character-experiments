@@ -1,0 +1,11 @@
+# Should generated side views change the face?
+
+**DEAD END** · notes only
+
+Equal weighting of generated side views hurt shape fitting in this benchmark.
+
+**Method.** Fit shared identity and independent poses. Vary only the contribution of the side landmarks. Measure side-view landmark distance as a percentage of eye spacing.
+
+**Result.** On known synthetic geometry, three clean views improved recovery from 1.00 to 0.76 mm. On 12 portrait sets with generated turns, mean side error was 2.60% at zero side weight, 2.97% at quarter weight and 3.20% at full weight. Different tests, different units.
+
+**Try instead.** Use generated turns for texture. Reserve shape constraints for verified views or silhouettes. Evaluate a held-out view before accepting extra constraints.

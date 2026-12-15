@@ -1,0 +1,4 @@
+title = "AnyMove: capture is not character creation"
+status = "LIMITED"
+access = "notes only"
+takeaway = "A two-view motion solver needs a matching skeleton and detectors before it can animate your character."
